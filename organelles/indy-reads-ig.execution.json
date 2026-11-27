@@ -1,0 +1,34 @@
+{
+  "manifest_hash": "78b6ca49b3d3605e951004bec604f6cfe0301843d7afbb29b522994f92dd6425",
+  "execution_personality": {
+    "devices": "none",
+    "filesystem": {
+      "allowlist": [],
+      "mode": "none"
+    },
+    "network": "egress-subprocess (gmail CLI)",
+    "platform": "linux-userland",
+    "process": "no-spawn",
+    "sandbox": "none",
+    "secrets": "none-required"
+  },
+  "kill_semantics": {
+    "kill": "drop in-flight; host emits final receipt",
+    "policy": "suspend-first per fabric doctrine",
+    "state": "stateless-no-checkpoint",
+    "suspend": "no-op (no persistent state; in-flight call may be dropped)"
+  },
+  "provenance": {
+    "build_source_commit": "<filled at registration>",
+    "manifest_hash_pinned_in_receipts": true,
+    "valence": "candidate (fail-closed external CLI)"
+  },
+  "resource_envelope": {
+    "cpu_cores": 1,
+    "io": "none",
+    "memory_mb": 512,
+    "wall_time_s": 60
+  },
+  "codon": "ig",
+  "organelle": "indy-gmail"
+}

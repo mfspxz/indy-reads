@@ -1,0 +1,34 @@
+{
+  "manifest_hash": "357ff7a61726daff517ea40eaf8d8ffe59c9f0546d888733e696d08ca3233edb",
+  "execution_personality": {
+    "devices": "none",
+    "filesystem": {
+      "allowlist": [],
+      "mode": "none"
+    },
+    "network": "none",
+    "platform": "linux-userland",
+    "process": "no-spawn",
+    "sandbox": "none",
+    "secrets": "none-required"
+  },
+  "kill_semantics": {
+    "kill": "drop in-flight; host emits final receipt",
+    "policy": "suspend-first per fabric doctrine",
+    "state": "stateful-in-memory (McpState / tokio runtime); suspend keeps state, kill drops it",
+    "suspend": "no-op (no persistent state; in-flight call may be dropped)"
+  },
+  "provenance": {
+    "build_source_commit": "<filled at registration>",
+    "manifest_hash_pinned_in_receipts": true,
+    "valence": "candidate (stateful claim/evidence dispatch)"
+  },
+  "resource_envelope": {
+    "cpu_cores": 1,
+    "io": "none",
+    "memory_mb": 512,
+    "wall_time_s": 60
+  },
+  "codon": "im",
+  "organelle": "indy-mcp"
+}
